@@ -1,15 +1,18 @@
 <div align="center">
 
-# ᗧ···ᗣ Pac-Man Search Agents
+# Solving Pac-Man Game using AI Search Agents
 
 ### *Teaching Pac-Man to think before he eats.*
 
-**CSI344 Artificial Intelligence · Lab 2 · Search Algorithms**
+**Artificial Intelligence Project· Search Algorithms**
 
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Tkinter](https://img.shields.io/badge/GUI-Tkinter-FFCC00?style=for-the-badge)
 ![AI](https://img.shields.io/badge/AI-Search%20Algorithms-8A2BE2?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-orange?style=for-the-badge)
+
+<img width="788" height="530" alt="image" src="https://github.com/user-attachments/assets/b71fdde4-e467-41f9-8ceb-738eb1bc5bfa" />
+
 
 ```
  %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -25,7 +28,7 @@
 
 ---
 
-## 🕹️ What is this?
+##  What is this?
 
 This is the classic **Pac-Man**, but **you don't play it, the AI does.**
 
@@ -35,7 +38,7 @@ The project is based on the famous [UC Berkeley CS188 Pac-Man projects](http://a
 
 ---
 
-## 🧠 The Algorithms
+##  The Algorithms
 
 | | Algorithm | Data structure | Idea | Finds shortest path? |
 |:-:|---|---|---|:-:|
@@ -78,7 +81,7 @@ flowchart LR
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 **Requirements:** Python 3.11+ with Tkinter (included in the standard Windows/macOS installer). No other packages needed.
 
@@ -165,11 +168,11 @@ lab2/
     └── test_cases/          autograder tests
 ```
 
-⭐ = the files where the actual AI is written.
+ = the files where the actual AI is written.
 
 ---
 
-## 🙏 Credits
+##  Credits
 
 - Original Pac-Man AI projects by **John DeNero, Dan Klein** and the [UC Berkeley CS188](http://ai.berkeley.edu) team, used for educational purposes.
 - Assigned as Lab 2 for **CSI344 Artificial Intelligence**.
