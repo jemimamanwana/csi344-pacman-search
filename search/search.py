@@ -116,7 +116,28 @@ def depthFirstSearch(problem):
 def breadthFirstSearch(problem):
     """Search the shallowest nodes in the search tree first."""
     "*** YOUR CODE HERE ***"
-    util.raiseNotDefined()
+    # Same skeleton as DFS, but a Queue (FIFO) means the oldest, shallowest
+    # path is explored first, so the search spreads out in rings and the
+    # first goal it reaches uses the fewest possible actions.
+    frontier = util.Queue()
+    frontier.push((problem.getStartState(), []))
+    visited = set()
+
+    while not frontier.isEmpty():
+        state, actions = frontier.pop()
+
+        if problem.isGoalState(state):
+            return actions
+
+        if state in visited:
+            continue
+        visited.add(state)
+
+        for successor, action, stepCost in problem.getSuccessors(state):
+            if successor not in visited:
+                frontier.push((successor, actions + [action]))
+
+    return []  # no path to the goal exists
 
 def uniformCostSearch(problem):
     """Search the node of least total cost first."""
