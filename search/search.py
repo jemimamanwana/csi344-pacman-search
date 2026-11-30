@@ -89,7 +89,29 @@ def depthFirstSearch(problem):
     print "Start's successors:", problem.getSuccessors(problem.getStartState())
     """
     "*** YOUR CODE HERE ***"
-    util.raiseNotDefined()
+    # Each frontier entry is (state, list of actions taken to reach it).
+    # A Stack (LIFO) means the most recently discovered path is explored first,
+    # so the search dives deep before backing up.
+    frontier = util.Stack()
+    frontier.push((problem.getStartState(), []))
+    visited = set()
+
+    while not frontier.isEmpty():
+        state, actions = frontier.pop()
+
+        if problem.isGoalState(state):
+            return actions
+
+        # Graph search: never expand the same state twice.
+        if state in visited:
+            continue
+        visited.add(state)
+
+        for successor, action, stepCost in problem.getSuccessors(state):
+            if successor not in visited:
+                frontier.push((successor, actions + [action]))
+
+    return []  # no path to the goal exists
 
 def breadthFirstSearch(problem):
     """Search the shallowest nodes in the search tree first."""

@@ -61,7 +61,7 @@ flowchart LR
 | # | Task | File | Branch | Status |
 |:-:|---|---|---|:-:|
 | 0 | Port the code from Python 2 to Python 3 | *all* | `py3-port` | ✅ |
-| 1 | Depth-First Search | `search.py` | `q1-dfs` | ⬜ |
+| 1 | Depth-First Search | `search.py` | `q1-dfs` | ✅ |
 | 2 | Breadth-First Search | `search.py` | `q2-bfs` | ⬜ |
 | 3 | Uniform Cost Search | `search.py` | `q3-ucs` | ⬜ |
 | 4 | A\* Search | `search.py` | `q4-astar` | ⬜ |
