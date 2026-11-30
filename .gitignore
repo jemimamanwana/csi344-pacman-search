@@ -1,0 +1,4 @@
+*.pyc
+__pycache__/
+search.zip
+search_202006269/
